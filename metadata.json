@@ -1,0 +1,8 @@
+{
+  "name": "MM | Estudio Contable Digital",
+  "description": "Plataforma profesional para servicios de contabilidad impositiva con asistente inteligente integrado.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
